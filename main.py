@@ -55,6 +55,8 @@ def ml_predict(vectorizer, model, text):
     vec = vectorizer.transform([text])
     label = NUMERIC_LABEL_MAP[int(model.predict(vec)[0])]
     confidence = model.predict_proba(vec).max() * 100
+    if confidence < 70:
+        label = "UNCERTAIN"
     return f"{label} (confidence: {confidence:.1f}%)"
 
 

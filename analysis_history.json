@@ -61,5 +61,19 @@
         ],
         "ml_prediction": "FAKE (confidence: 92.3%)",
         "date": "2026-12-17 12:02:55"
+    },
+    {
+        "original_news": "The meeting is tommorow",
+        "cleaned_news": "the meeting is tommorow",
+        "detected_keywords": [],
+        "ml_prediction": "UNCERTAIN (confidence: 66.7%)",
+        "date": "2026-12-17 12:32:49"
+    },
+    {
+        "original_news": "Government announces new education policy",
+        "cleaned_news": "government announces new education policy",
+        "detected_keywords": [],
+        "ml_prediction": "UNCERTAIN (confidence: 51.7%)",
+        "date": "2026-12-17 12:34:18"
     }
 ]

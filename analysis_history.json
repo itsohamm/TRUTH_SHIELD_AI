@@ -1,1 +1,65 @@
-{"original_news": "SHOCKING!!! A secret cure is available. Share immediately!", "cleaned_news": "shocking a secret cure is available share immediately", "detected_keywords": ["shocking", "secret cure", "share immediately"], "date": "2026-12-14 13:19:32"}
+[
+    {
+        "original_news": "python -u \"c:\\Users\\hp\\TRUTH_SHIELD_AI\\main.py\"",
+        "cleaned_news": "python u cusershptruthshieldaimainpy",
+        "detected_keywords": [],
+        "ml_prediction": "REAL (confidence: 50.7%)",
+        "date": "2026-12-14 14:59:57"
+    },
+    {
+        "original_news": "Secret curve gauranteed share immediately",
+        "cleaned_news": "secret curve gauranteed share immediately",
+        "detected_keywords": [
+            "share immediately",
+            "secret"
+        ],
+        "ml_prediction": "FAKE (confidence: 63.3%)",
+        "date": "2026-12-14 15:11:52"
+    },
+    {
+        "original_news": "Secret curve gauranteed share immediately",
+        "cleaned_news": "secret curve gauranteed share immediately",
+        "detected_keywords": [
+            "share immediately",
+            "secret"
+        ],
+        "ml_prediction": "FAKE (confidence: 63.3%)",
+        "date": "2026-12-14 15:32:06"
+    },
+    {
+        "original_news": "Shocking! Secret cure found, share immediately before they delete this",
+        "cleaned_news": "shocking secret cure found share immediately before they delete this",
+        "detected_keywords": [
+            "share immediately",
+            "shocking",
+            "secret",
+            "cure"
+        ],
+        "ml_prediction": "FAKE (confidence: 92.3%)",
+        "date": "2026-12-16 17:38:19"
+    },
+    {
+        "original_news": "Shocking! Secret cure found, share immediately before they delete this",
+        "cleaned_news": "shocking secret cure found share immediately before they delete this",
+        "detected_keywords": [
+            "share immediately",
+            "shocking",
+            "secret",
+            "cure"
+        ],
+        "ml_prediction": "FAKE (confidence: 92.3%)",
+        "date": "2026-12-16 21:15:49"
+    },
+    {
+        "original_news": "Shocking! Secret cure found, share immediately before they delete this",
+        "cleaned_news": "shocking secret cure found share immediately before they delete this",
+        "detected_keywords": [
+            "share immediately",
+            "shocking",
+            "secret",
+            "cure"
+        ],
+        "ml_prediction": "FAKE (confidence: 92.3%)",
+        "date": "2026-12-17 12:02:55"
+    }
+]

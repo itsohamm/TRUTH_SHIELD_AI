@@ -1,0 +1,6 @@
+news_detection/Fake.csv
+news_detection/True.csv
+news_detection/big_dataset.csv
+__pycache__/
+*.pyc
+main copy*.py

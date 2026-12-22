@@ -4,3 +4,7 @@ news_detection/big_dataset.csv
 __pycache__/
 *.pyc
 main copy*.py
+.venv/
+image_detection/test.jpg
+*.jpeg
+

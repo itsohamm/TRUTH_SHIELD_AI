@@ -8,3 +8,6 @@ main copy*.py
 image_detection/test.jpg
 *.jpeg
 
+'nimage_detection/data/
+
+image_detection/data/

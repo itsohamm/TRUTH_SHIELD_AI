@@ -38,3 +38,36 @@ if st.button("Analyze"):
             st.info("No suspicious keywords detected.")
 
         st.caption("Experimental: the model is trained on English news. Always verify from trusted sources.")
+
+        # ---------- Image check ----------
+from pathlib import Path
+import numpy as np
+import tensorflow as tf
+
+
+@st.cache_resource
+def get_image_model():
+    path = Path(__file__).parent / "image_detection" / "mobilenet_model.keras"
+    return tf.keras.models.load_model(path)
+
+
+st.header("Image Check")
+photo = st.file_uploader("Upload a photo", type=["jpg", "jpeg", "png"])
+
+if photo:
+    try:
+        img = tf.keras.utils.load_img(photo, target_size=(224, 224))
+    except Exception:
+        st.warning("This file could not be read. Try another JPG or PNG.")
+        st.stop()
+
+    st.image(photo, width=300)
+    batch = np.expand_dims(tf.keras.utils.img_to_array(img), axis=0)
+    score = get_image_model().predict(batch, verbose=0)[0][0]
+
+    if score >= 0.5:
+        st.success(f"Looks REAL ({score * 100:.2f}%)")
+    else:
+        st.error(f"Looks AI-GENERATED ({(1 - score) * 100:.2f}%)")
+    st.caption("This model can be wrong, especially on real camera photos.")
+    
